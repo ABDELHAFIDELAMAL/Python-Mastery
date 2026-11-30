@@ -1,0 +1,2 @@
+
+print("En science des données\n\tpython est devenu le langage de prédilection!\n\t\tPython en data science,\n\t\tEst devenu une référence.\nIl permet de traiter des données de types très variées,\net de piloter des outils de traitement avancé")
